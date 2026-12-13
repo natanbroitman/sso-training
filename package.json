@@ -1,0 +1,21 @@
+{
+  "name": "sso-training",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenID Connect SSO from scratch: an identity provider and two client apps, built to explain the flow and its security controls.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "start": "node start.js",
+    "idp": "node start.js idp",
+    "app-a": "node start.js app-a",
+    "app-b": "node start.js app-b",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "jose": "^6.0.11"
+  }
+}
